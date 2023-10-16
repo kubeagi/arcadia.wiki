@@ -1,3 +1,3 @@
 Welcome to the arcadia wiki!
 
-![image](https://github.com/kubeagi/arcadia/assets/30621793/5546dd68-91e3-48f1-8273-b2df7ece6366)
+![image](https://github.com/kubeagi/arcadia/assets/30621793/fe1192c5-78d9-41bb-b44b-a24f0078e8fd)
